@@ -1,0 +1,49 @@
+# Swiss Agent Network
+
+Swiss Agent Network est une plateforme d'agents IA personnels
+pour les entrepreneurs et PME de Suisse romande.
+
+## Ce que nous faisons
+
+Nous fournissons des agents IA qui automatisent les tâches
+répétitives des dirigeants de PME : gestion des emails,
+agenda, CRM, devis et relances prospects.
+
+L'agent est opérationnel en 48h après l'inscription.
+Un appel de configuration de 30 minutes suffit.
+
+## Tarifs
+
+- Starter : 390 CHF/mois (1 agent, Gmail, Calendar, Telegram)
+- Pro : 790 CHF/mois (toutes intégrations, CRM, tâches planifiées)
+- Full Stack : 1490 CHF/mois (3 agents, Microsoft 365, onboarding)
+- Essai gratuit 14 jours sans carte bancaire
+- Remise 20% en paiement annuel
+
+## Intégrations disponibles
+
+Gmail, Outlook, IMAP/SMTP, Google Calendar, Calendly,
+Google Drive, Google Docs, Google Sheets, Notion,
+Odoo, Salesforce, Pipedrive, HubSpot,
+Telegram, Discord, Slack, WhatsApp,
+Bexio, Abacus, Shopify, WooCommerce,
+PostgreSQL, MySQL, REST API custom
+
+## Technologie
+
+Basé sur Claude (Anthropic). Données chiffrées AES-256.
+Hébergement Europe. Conforme LPD suisse.
+
+## Zone géographique
+
+Principalement Suisse romande (Vaud, Genève, Fribourg,
+Neuchâtel, Valais, Jura, Berne francophone).
+Service disponible dans toute la Suisse.
+
+## Contact
+
+Site : https://swissagentnetwork.ch
+App : https://app.swissagentnetwork.ch
+Email : info@swissagentnetwork.com
+Téléphone : +41 79 954 77 71
+Adresse : Genève, Suisse
